@@ -1,5 +1,4 @@
 # DWICAHYOPUTRO
-# 21060124120017
 
 # Solar PV Sizing
 
